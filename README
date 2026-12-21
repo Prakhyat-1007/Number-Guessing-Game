@@ -1,0 +1,51 @@
+# 🎯 Number Guessing Game
+
+A simple and interactive browser-based Number Guessing Game built using **HTML, CSS, and JavaScript**, and deployed using **Microsoft Azure Static Web Apps**.
+
+## 🌐 Live Demo
+
+[Play the Number Guessing Game](https://happy-glacier-07cddfb00.5.azurestaticapps.net/)
+
+## ✨ Features
+
+- Random number generation between 1 and 100.
+- 7 attempts to guess the correct number.
+- Hints to indicate whether the guess is too high or too low.
+- Input validation.
+- Win and game-over messages.
+- Play Again option to restart the game.
+
+## 🛠️ Technologies Used
+
+- HTML5 – Structure
+- CSS3 – Styling and layout
+- JavaScript – Game logic and interactivity
+- Microsoft Azure Static Web Apps – Deployment
+- GitHub – Source code management
+
+## 📁 Project Structure
+
+```text
+Number-Guessing-Game/
+│
+├── index.html
+├── style.css
+└── script.js
+```
+
+## 🚀 Deployment
+
+The project is hosted on Microsoft Azure Static Web Apps and connected to GitHub for deployment.
+
+## 🎓 Learning Outcomes
+
+Through this project, I practised:
+- JavaScript fundamentals and DOM manipulation.
+- Conditional statements and loops.
+- Event handling and user input validation.
+- Connecting a GitHub repository to Azure.
+- Deploying a static website to the cloud.
+
+## 👨‍💻 Author
+
+**Prakhyat Agarwal**
