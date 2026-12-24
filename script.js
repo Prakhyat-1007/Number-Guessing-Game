@@ -1,4 +1,3 @@
-
 let secretNumber;
 let attempts = 0;
 const maxAttempts = 7;
